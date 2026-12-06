@@ -1,0 +1,59 @@
+Installation
+============
+
+The program needs:
+  * An NVIDIA GPU and driver
+  * CUDA Toolkit 11.0 or newer (provides nvcc, the CUDA runtime and NPP)
+  * A C++17 host compiler supported by your nvcc (g++ 9-12 work well)
+  * OpenCV 4 development files (used only to read/write image files)
+  * make and pkg-config
+
+Coursera lab (CUDA at Scale for the Enterprise)
+-----------------------------------------------
+Everything is preinstalled. From the project folder:
+
+    make build
+    ./run.sh
+
+Ubuntu / Debian
+---------------
+    sudo apt-get install build-essential pkg-config libopencv-dev
+    # CUDA: install the toolkit from https://developer.nvidia.com/cuda-downloads
+    # (or `sudo apt-get install nvidia-cuda-toolkit` for the distro version)
+    make build
+
+If nvcc rejects your default g++ version, choose a supported one:
+
+    sudo apt-get install g++-12
+    make build HOST_COMPILER=g++-12
+
+Other Linux distributions
+-------------------------
+Install the CUDA Toolkit from NVIDIA and your distribution's OpenCV
+development package (opencv-devel on Fedora/RHEL, opencv on Arch), then
+run `make build`.
+
+Windows
+-------
+Use WSL2 with an NVIDIA driver that supports CUDA on WSL, then follow the
+Ubuntu instructions inside WSL.
+
+Google Colab
+------------
+Choose a GPU runtime, upload or clone the repository, then run:
+
+    !apt-get -qq install libopencv-dev
+    !cd <repo> && make build && ./run.sh --quick
+
+Data
+----
+    data/download_data.sh            # USC-SIPI aerials (default, ~86 MB)
+    data/download_data.sh textures   # or another SIPI volume
+
+Any png/jpg/tif/bmp/pgm/ppm files placed anywhere under data/ are found
+automatically. If downloads are not possible, use --synthetic N.
+
+Code style check (optional)
+---------------------------
+    pip install cpplint
+    make lint

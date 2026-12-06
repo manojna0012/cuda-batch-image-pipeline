@@ -1,0 +1,13 @@
+=== Summary ===
+Images processed      : 12 (0 skipped)
+Total megapixels      : 201.33
+Operations            : gray,blur,box,sobel,equalize
+GPU kernel time       : 31.86 ms
+GPU time incl. copies : 95.11 ms
+GPU kernel throughput : 6318.73 MP/s
+CPU reference time    : 14630.08 ms
+CPU throughput        : 13.76 MP/s
+Speedup (incl. copies): 153.82x
+Speedup (kernels only): 459.17x
+Validation            : all images PASS (tolerance 1)
+Per-image CSV         : output/stress/timings.csv

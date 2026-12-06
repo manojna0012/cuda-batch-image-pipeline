@@ -1,0 +1,12 @@
+# Build products
+build/
+bin/*.exe
+
+# Downloaded datasets (fetch with data/download_data.sh)
+data/sipi_*/
+data/*.tar.gz
+
+# Large generated results. A small copy of the proof-of-execution files
+# lives in results/, which IS committed.
+output/
+proof_of_execution.tar.gz

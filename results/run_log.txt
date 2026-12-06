@@ -1,0 +1,175 @@
+Run started: Sun 06 Dec 2026 05:00:54 PM UTC
+name, driver_version, memory.total [MiB]
+NVIDIA L4, 560.28.03, 23034 MiB
+Cuda compilation tools, release 11.3, V11.3.109
+Build cuda_11.3.r11.3/compiler.29920130_0
+
+$ ./bin/gpu_pipeline.exe --input data --output output/edges --ops blur,sobel --sigma 1.5
+=== GPU batch image pipeline ===
+Input folder : data
+Output folder: output/edges
+Images       : 39 (0 synthetic of 2048x2048)
+Operations   : gray,blur,sobel
+Sigma / box  : 1.50 / 5
+Mode         : GPU + CPU check
+GPU 0: NVIDIA L4 (compute capability 8.9, 58 SMs, 22593 MiB)
+
+[1/39] 000_Lena                      1666x1250   GPU    0.900 ms (kernels   0.131)  CPU     72.36 ms  x  80.4  diff 1 PASS
+[2/39] 001_2.1.01                     512x512    GPU    0.269 ms (kernels   0.059)  CPU      8.49 ms  x  31.6  diff 1 PASS
+[3/39] 002_2.1.02                     512x512    GPU    0.186 ms (kernels   0.035)  CPU      8.48 ms  x  45.5  diff 1 PASS
+[4/39] 003_2.1.03                     512x512    GPU    0.207 ms (kernels   0.042)  CPU      8.82 ms  x  42.6  diff 1 PASS
+[5/39] 004_2.1.04                     512x512    GPU    0.245 ms (kernels   0.054)  CPU      8.49 ms  x  34.6  diff 1 PASS
+[6/39] 005_2.1.05                     512x512    GPU    0.249 ms (kernels   0.054)  CPU      8.49 ms  x  34.1  diff 1 PASS
+[7/39] 006_2.1.06                     512x512    GPU    0.243 ms (kernels   0.054)  CPU      8.51 ms  x  34.9  diff 1 PASS
+[8/39] 007_2.1.07                     512x512    GPU    0.250 ms (kernels   0.048)  CPU      8.55 ms  x  34.2  diff 0 PASS
+[9/39] 008_2.1.08                     512x512    GPU    0.240 ms (kernels   0.051)  CPU      8.62 ms  x  35.9  diff 1 PASS
+[10/39] 009_2.1.09                     512x512    GPU    0.243 ms (kernels   0.053)  CPU      8.51 ms  x  35.0  diff 1 PASS
+[11/39] 010_2.1.10                     512x512    GPU    0.234 ms (kernels   0.048)  CPU      9.04 ms  x  38.6  diff 0 PASS
+[12/39] 011_2.1.11                     512x512    GPU    0.215 ms (kernels   0.045)  CPU      8.51 ms  x  39.6  diff 1 PASS
+[13/39] 012_2.1.12                     512x512    GPU    0.182 ms (kernels   0.033)  CPU      8.48 ms  x  46.7  diff 1 PASS
+[14/39] 013_2.2.01                    1024x1024   GPU    0.563 ms (kernels   0.087)  CPU     37.63 ms  x  66.9  diff 1 PASS
+[15/39] 014_2.2.02                    1024x1024   GPU    0.612 ms (kernels   0.082)  CPU     37.57 ms  x  61.4  diff 1 PASS
+[16/39] 015_2.2.03                    1024x1024   GPU    0.593 ms (kernels   0.092)  CPU     37.50 ms  x  63.2  diff 1 PASS
+[17/39] 016_2.2.04                    1024x1024   GPU    0.624 ms (kernels   0.088)  CPU     37.78 ms  x  60.6  diff 1 PASS
+[18/39] 017_2.2.05                    1024x1024   GPU    0.595 ms (kernels   0.087)  CPU     37.56 ms  x  63.1  diff 1 PASS
+[19/39] 018_2.2.06                    1024x1024   GPU    0.570 ms (kernels   0.097)  CPU     37.55 ms  x  65.9  diff 1 PASS
+[20/39] 019_2.2.07                    1024x1024   GPU    0.519 ms (kernels   0.078)  CPU     37.55 ms  x  72.3  diff 1 PASS
+[21/39] 020_2.2.08                    1024x1024   GPU    0.573 ms (kernels   0.094)  CPU     37.54 ms  x  65.5  diff 1 PASS
+[22/39] 021_2.2.09                    1024x1024   GPU    0.523 ms (kernels   0.080)  CPU     37.56 ms  x  71.9  diff 1 PASS
+[23/39] 022_2.2.10                    1024x1024   GPU    0.558 ms (kernels   0.093)  CPU     37.71 ms  x  67.5  diff 1 PASS
+[24/39] 023_2.2.11                    1024x1024   GPU    0.561 ms (kernels   0.092)  CPU     37.59 ms  x  67.0  diff 1 PASS
+[25/39] 024_2.2.12                    1024x1024   GPU    0.576 ms (kernels   0.089)  CPU     37.85 ms  x  65.7  diff 1 PASS
+[26/39] 025_2.2.13                    1024x1024   GPU    0.561 ms (kernels   0.091)  CPU     37.61 ms  x  67.1  diff 1 PASS
+[27/39] 026_2.2.14                    1024x1024   GPU    0.560 ms (kernels   0.089)  CPU     37.54 ms  x  67.1  diff 1 PASS
+[28/39] 027_2.2.15                    1024x1024   GPU    0.563 ms (kernels   0.093)  CPU     37.59 ms  x  66.8  diff 1 PASS
+[29/39] 028_2.2.16                    1024x1024   GPU    0.520 ms (kernels   0.078)  CPU     37.56 ms  x  72.2  diff 1 PASS
+[30/39] 029_2.2.17                    1024x1024   GPU    0.563 ms (kernels   0.092)  CPU     37.55 ms  x  66.7  diff 1 PASS
+[31/39] 030_2.2.18                    1024x1024   GPU    0.567 ms (kernels   0.092)  CPU     37.91 ms  x  66.9  diff 1 PASS
+[32/39] 031_2.2.19                    1024x1024   GPU    0.519 ms (kernels   0.076)  CPU     37.60 ms  x  72.4  diff 1 PASS
+[33/39] 032_2.2.20                    1024x1024   GPU    0.514 ms (kernels   0.077)  CPU     37.76 ms  x  73.4  diff 1 PASS
+[34/39] 033_2.2.21                    1024x1024   GPU    0.593 ms (kernels   0.085)  CPU     37.58 ms  x  63.4  diff 1 PASS
+[35/39] 034_2.2.22                    1024x1024   GPU    0.516 ms (kernels   0.076)  CPU     37.63 ms  x  72.9  diff 1 PASS
+[36/39] 035_2.2.23                    1024x1024   GPU    0.555 ms (kernels   0.079)  CPU     37.92 ms  x  68.3  diff 1 PASS
+[37/39] 036_2.2.24                    1024x1024   GPU    0.578 ms (kernels   0.079)  CPU     37.63 ms  x  65.1  diff 1 PASS
+[38/39] 037_3.2.25                    1024x1024   GPU    0.522 ms (kernels   0.080)  CPU     37.57 ms  x  71.9  diff 1 PASS
+[39/39] 038_wash-ir                   2250x2250   GPU    1.979 ms (kernels   0.298)  CPU    176.36 ms  x  89.1  diff 1 PASS
+
+=== Summary ===
+Images processed      : 39 (0 skipped)
+Total megapixels      : 36.51
+Operations            : gray,blur,sobel
+GPU kernel time       : 3.15 ms
+GPU time incl. copies : 19.64 ms
+GPU kernel throughput : 11581.81 MP/s
+CPU reference time    : 1292.56 ms
+CPU throughput        : 28.24 MP/s
+Speedup (incl. copies): 65.81x
+Speedup (kernels only): 410.08x
+Validation            : all images PASS (tolerance 1)
+Per-image CSV         : output/edges/timings.csv
+(exit code 0)
+
+$ ./bin/gpu_pipeline.exe --input data --output output/enhance --ops equalize --save-steps
+=== GPU batch image pipeline ===
+Input folder : data
+Output folder: output/enhance
+Images       : 39 (0 synthetic of 2048x2048)
+Operations   : gray,equalize
+Sigma / box  : 1.50 / 5
+Mode         : GPU + CPU check
+GPU 0: NVIDIA L4 (compute capability 8.9, 58 SMs, 22593 MiB)
+
+[1/39] 000_Lena                      1666x1250   GPU    0.818 ms (kernels   0.050)  CPU      6.99 ms  x   8.6  diff 0 PASS
+[2/39] 001_2.1.01                     512x512    GPU    0.273 ms (kernels   0.052)  CPU      1.00 ms  x   3.7  diff 0 PASS
+[3/39] 002_2.1.02                     512x512    GPU    0.257 ms (kernels   0.048)  CPU      1.22 ms  x   4.7  diff 0 PASS
+[4/39] 003_2.1.03                     512x512    GPU    0.251 ms (kernels   0.043)  CPU      1.12 ms  x   4.5  diff 0 PASS
+[5/39] 004_2.1.04                     512x512    GPU    0.263 ms (kernels   0.045)  CPU      1.03 ms  x   3.9  diff 0 PASS
+[6/39] 005_2.1.05                     512x512    GPU    0.274 ms (kernels   0.050)  CPU      1.39 ms  x   5.1  diff 0 PASS
+[7/39] 006_2.1.06                     512x512    GPU    0.301 ms (kernels   0.049)  CPU      0.90 ms  x   3.0  diff 0 PASS
+[8/39] 007_2.1.07                     512x512    GPU    0.183 ms (kernels   0.032)  CPU      0.89 ms  x   4.8  diff 0 PASS
+[9/39] 008_2.1.08                     512x512    GPU    0.179 ms (kernels   0.031)  CPU      0.76 ms  x   4.2  diff 0 PASS
+[10/39] 009_2.1.09                     512x512    GPU    0.257 ms (kernels   0.047)  CPU      1.05 ms  x   4.1  diff 0 PASS
+[11/39] 010_2.1.10                     512x512    GPU    0.211 ms (kernels   0.041)  CPU      0.88 ms  x   4.2  diff 0 PASS
+[12/39] 011_2.1.11                     512x512    GPU    0.203 ms (kernels   0.041)  CPU      0.77 ms  x   3.8  diff 0 PASS
+[13/39] 012_2.1.12                     512x512    GPU    0.272 ms (kernels   0.054)  CPU      0.89 ms  x   3.3  diff 0 PASS
+[14/39] 013_2.2.01                    1024x1024   GPU    0.625 ms (kernels   0.050)  CPU      3.10 ms  x   5.0  diff 0 PASS
+[15/39] 014_2.2.02                    1024x1024   GPU    0.590 ms (kernels   0.049)  CPU      3.10 ms  x   5.3  diff 0 PASS
+[16/39] 015_2.2.03                    1024x1024   GPU    0.573 ms (kernels   0.050)  CPU      3.05 ms  x   5.3  diff 0 PASS
+[17/39] 016_2.2.04                    1024x1024   GPU    0.622 ms (kernels   0.047)  CPU      3.06 ms  x   4.9  diff 0 PASS
+[18/39] 017_2.2.05                    1024x1024   GPU    0.580 ms (kernels   0.055)  CPU      3.06 ms  x   5.3  diff 0 PASS
+[19/39] 018_2.2.06                    1024x1024   GPU    0.479 ms (kernels   0.038)  CPU      3.06 ms  x   6.4  diff 0 PASS
+[20/39] 019_2.2.07                    1024x1024   GPU    0.486 ms (kernels   0.041)  CPU      3.06 ms  x   6.3  diff 0 PASS
+[21/39] 020_2.2.08                    1024x1024   GPU    0.631 ms (kernels   0.060)  CPU      3.11 ms  x   4.9  diff 0 PASS
+[22/39] 021_2.2.09                    1024x1024   GPU    0.590 ms (kernels   0.058)  CPU      3.10 ms  x   5.3  diff 0 PASS
+[23/39] 022_2.2.10                    1024x1024   GPU    0.623 ms (kernels   0.057)  CPU      3.12 ms  x   5.0  diff 0 PASS
+[24/39] 023_2.2.11                    1024x1024   GPU    0.489 ms (kernels   0.038)  CPU      3.08 ms  x   6.3  diff 0 PASS
+[25/39] 024_2.2.12                    1024x1024   GPU    0.485 ms (kernels   0.038)  CPU      3.10 ms  x   6.4  diff 0 PASS
+[26/39] 025_2.2.13                    1024x1024   GPU    0.628 ms (kernels   0.049)  CPU      3.06 ms  x   4.9  diff 0 PASS
+[27/39] 026_2.2.14                    1024x1024   GPU    0.481 ms (kernels   0.039)  CPU      3.10 ms  x   6.4  diff 0 PASS
+[28/39] 027_2.2.15                    1024x1024   GPU    0.497 ms (kernels   0.041)  CPU      3.12 ms  x   6.3  diff 0 PASS
+[29/39] 028_2.2.16                    1024x1024   GPU    0.482 ms (kernels   0.040)  CPU      3.08 ms  x   6.4  diff 0 PASS
+[30/39] 029_2.2.17                    1024x1024   GPU    0.483 ms (kernels   0.041)  CPU      3.12 ms  x   6.5  diff 0 PASS
+[31/39] 030_2.2.18                    1024x1024   GPU    0.574 ms (kernels   0.047)  CPU      3.04 ms  x   5.3  diff 0 PASS
+[32/39] 031_2.2.19                    1024x1024   GPU    0.599 ms (kernels   0.051)  CPU      3.07 ms  x   5.1  diff 0 PASS
+[33/39] 032_2.2.20                    1024x1024   GPU    0.531 ms (kernels   0.039)  CPU      3.06 ms  x   5.7  diff 0 PASS
+[34/39] 033_2.2.21                    1024x1024   GPU    0.490 ms (kernels   0.042)  CPU      3.17 ms  x   6.5  diff 0 PASS
+[35/39] 034_2.2.22                    1024x1024   GPU    0.573 ms (kernels   0.051)  CPU      3.11 ms  x   5.4  diff 0 PASS
+[36/39] 035_2.2.23                    1024x1024   GPU    0.483 ms (kernels   0.040)  CPU      3.14 ms  x   6.5  diff 0 PASS
+[37/39] 036_2.2.24                    1024x1024   GPU    0.512 ms (kernels   0.040)  CPU      3.05 ms  x   6.0  diff 0 PASS
+[38/39] 037_3.2.25                    1024x1024   GPU    0.633 ms (kernels   0.043)  CPU      3.06 ms  x   4.8  diff 0 PASS
+[39/39] 038_wash-ir                   2250x2250   GPU    1.779 ms (kernels   0.080)  CPU     16.76 ms  x   9.4  diff 0 PASS
+
+=== Summary ===
+Images processed      : 39 (0 skipped)
+Total megapixels      : 36.51
+Operations            : gray,equalize
+GPU kernel time       : 1.81 ms
+GPU time incl. copies : 19.26 ms
+GPU kernel throughput : 20213.43 MP/s
+CPU reference time    : 112.81 ms
+CPU throughput        : 323.59 MP/s
+Speedup (incl. copies): 5.86x
+Speedup (kernels only): 62.47x
+Validation            : all images PASS (tolerance 1)
+Per-image CSV         : output/enhance/timings.csv
+(exit code 0)
+
+$ ./bin/gpu_pipeline.exe --input none --output output/stress --synthetic 12 --synthetic-size 4096 --ops blur,box,sobel,equalize --box-size 7 --max-saved 1
+=== GPU batch image pipeline ===
+Input folder : none
+Output folder: output/stress
+Images       : 12 (12 synthetic of 4096x4096)
+Operations   : gray,blur,box,sobel,equalize
+Sigma / box  : 1.50 / 7
+Mode         : GPU + CPU check
+GPU 0: NVIDIA L4 (compute capability 8.9, 58 SMs, 22593 MiB)
+
+[1/12] 000_synthetic1000             4096x4096   GPU    7.939 ms (kernels   2.645)  CPU   1219.40 ms  x 153.6  diff 1 PASS
+[2/12] 001_synthetic1001             4096x4096   GPU    7.921 ms (kernels   2.655)  CPU   1217.81 ms  x 153.7  diff 1 PASS
+[3/12] 002_synthetic1002             4096x4096   GPU    7.929 ms (kernels   2.661)  CPU   1219.91 ms  x 153.9  diff 1 PASS
+[4/12] 003_synthetic1003             4096x4096   GPU    7.923 ms (kernels   2.656)  CPU   1218.13 ms  x 153.7  diff 1 PASS
+[5/12] 004_synthetic1004             4096x4096   GPU    7.916 ms (kernels   2.656)  CPU   1219.61 ms  x 154.1  diff 1 PASS
+[6/12] 005_synthetic1005             4096x4096   GPU    7.923 ms (kernels   2.655)  CPU   1216.59 ms  x 153.6  diff 1 PASS
+[7/12] 006_synthetic1006             4096x4096   GPU    7.924 ms (kernels   2.656)  CPU   1217.77 ms  x 153.7  diff 1 PASS
+[8/12] 007_synthetic1007             4096x4096   GPU    7.929 ms (kernels   2.655)  CPU   1223.40 ms  x 154.3  diff 1 PASS
+[9/12] 008_synthetic1008             4096x4096   GPU    7.927 ms (kernels   2.656)  CPU   1222.12 ms  x 154.2  diff 1 PASS
+[10/12] 009_synthetic1009             4096x4096   GPU    7.930 ms (kernels   2.659)  CPU   1218.32 ms  x 153.6  diff 1 PASS
+[11/12] 010_synthetic1010             4096x4096   GPU    7.927 ms (kernels   2.656)  CPU   1218.58 ms  x 153.7  diff 1 PASS
+[12/12] 011_synthetic1011             4096x4096   GPU    7.923 ms (kernels   2.653)  CPU   1218.44 ms  x 153.8  diff 1 PASS
+
+=== Summary ===
+Images processed      : 12 (0 skipped)
+Total megapixels      : 201.33
+Operations            : gray,blur,box,sobel,equalize
+GPU kernel time       : 31.86 ms
+GPU time incl. copies : 95.11 ms
+GPU kernel throughput : 6318.73 MP/s
+CPU reference time    : 14630.08 ms
+CPU throughput        : 13.76 MP/s
+Speedup (incl. copies): 153.82x
+Speedup (kernels only): 459.17x
+Validation            : all images PASS (tolerance 1)
+Per-image CSV         : output/stress/timings.csv
+(exit code 0)
+
+Run finished: Sun 06 Dec 2026 05:01:48 PM UTC
